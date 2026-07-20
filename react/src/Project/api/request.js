@@ -35,4 +35,7 @@ export const getRequest=async()=>{
       throw err 
     }
  }
-  
+  export const banks=async()=>{
+    const response = await api.get('/request/banks')
+    return response.data
+}

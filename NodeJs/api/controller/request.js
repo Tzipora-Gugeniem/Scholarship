@@ -17,7 +17,7 @@ export const getBanksDictionary = async (req, res) => {
         const dictionary = {};
 
         records.forEach(item => {
-const bankCode = item["Bank_Code"]?.toString().padStart(2, '0');
+         const bankCode = item["Bank_Code"]?.toString().padStart(2, '0');
             const bankName = item["Bank_Name"]?.trim();
             const branchCode = item["Branch_Code"]?.toString().padStart(3, '0');
             const branchName = item["Branch_Name"]?.trim();
