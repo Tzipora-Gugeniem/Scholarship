@@ -17,7 +17,6 @@ app.use(express.json())
 // פתרון בעיית הcors
 app.use(cors({ origin: 'http://localhost:3000', credentials: true }))
 // חיבור למסד הנתונים
-console.log('MongoDB URI:', process.env.MONGO_URI);
 mongoose.connect(process.env.MONGO_URI)
     .then(() => {
         console.log('connect to mongoDB');
